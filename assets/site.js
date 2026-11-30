@@ -215,7 +215,7 @@
     "tra-calo": "tra-calo.html", "kien-thuc": "kien-thuc.html", "goi": "goi-tu-van.html", "hoi-dap": "hoi-dap.html" };
   if (!document.querySelector("[data-tab-link]")) {
     var oldHash = location.hash.slice(1);
-    if (PAGES[oldHash]) location.replace(PAGES[oldHash]);
+    if (Object.prototype.hasOwnProperty.call(PAGES, oldHash)) location.replace(PAGES[oldHash]);
   } else {
   // tabs: each menu item shows its own view; the contact block stays under every view
   var TABS ={ "trang-chu": "", "phuong-phap": "Phương pháp", "tra-calo": "Tra calo món Việt", "kien-thuc": "Kiến thức", "tinh-calo": "Tính calo", "goi": "Gói tư vấn", "hoi-dap": "Hỏi đáp" };
